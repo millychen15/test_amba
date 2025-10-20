@@ -1,0 +1,13 @@
+V= 1.0
+R= 1.0.0
+prefix=/usr
+exec_prefix=${prefix}
+libdir=/usr/lib
+includedir=${prefix}/include/ambaimg-header
+
+Name: Libimgflow
+Description: Ambarella Libimgflow
+Version: ${R}
+Requires:
+Libs: -L${libdir} -limg_flow_cv5x -llua -limg_algo_cv5x_dyn -limg_dsp_cv5x_dyn
+Cflags: -I${includedir}
